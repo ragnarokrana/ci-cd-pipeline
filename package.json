@@ -1,0 +1,10 @@
+{
+    "name": "my-app",
+    "version": "1.0.0",
+    "description": "Simple CI/CD demo",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "test": "node test/index.test.js"
+    }
+}
